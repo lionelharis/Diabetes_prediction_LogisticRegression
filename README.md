@@ -1,0 +1,2 @@
+# Diabetes_prediction_LogisticRegression
+Diabetes Prediction using Logistic Regression
